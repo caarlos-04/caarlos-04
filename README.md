@@ -1,8 +1,8 @@
-![Banner](https://raw.githubusercontent.com/caarlos-04/caarlos-04/main/banner2.png)
+# 👋 Carlos Mazarico - Computer Engineer| [<img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="30" alt="LinkedIn"/>]([https://www.linkedin.com/in/caarlos-04/](https://www.linkedin.com/in/carlos-mazarico/))
 
-# 👋 Carlos Mazarico - Computer engineering student | [<img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="30" alt="LinkedIn"/>]([https://www.linkedin.com/in/caarlos-04/](https://www.linkedin.com/in/carlos-mazarico/))
+🎓 BSc in Computer Engineering, **Universitat de Lleida (UdL)**
 
-🎓 Fourth-year Computer Engineering student at **Universitat de Lleida (UdL)**  
+🎓 Currently pursuing a **Master's in Computer Engineering**, **UdL**
 
 💻 Passionate about Artificial Intelligence  
 
@@ -20,10 +20,19 @@
 </p>
 
 ---
- <!-- <img src="https://github-readme-stats.vercel.app/api?username=caarlos-04&show_icons=true&theme=dracula" /> -->
-<!--<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=caarlos-04&layout=compact&theme=dracula" /> 
+
+### 🚀 Featured projects
+ 
+- 🔗 [PalmPass](https://github.com/Palm-Pass/PalmPass) — Face and gesture detection for Arch Linux authentication
+
+---
+
+### 📊 GitHub stats
+ 
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=caarlos-04&theme=dracula&hide_border=true" />
 </p>
-
-
-
+ 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=caarlos-04&color=blueviolet&style=flat" alt="Visitor count"/>
+</p>
